@@ -10,4 +10,4 @@ A small web page that lists the students enrolled in CSC220.
 HTML, CSS and plain JavaScript
  
 ## Author
-Your Name - CSC220 Web Development II, Stamford International University
+Ratchanon Ogawa - CSC220 Web Development II, Stamford International University
